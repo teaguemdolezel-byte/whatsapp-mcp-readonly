@@ -1,0 +1,8 @@
+*.db
+claude_desktop_config.json
+whatsapp.log
+# Read-only build: never commit your WhatsApp session, messages or downloaded media
+whatsapp-bridge/store/
+whatsapp-mcp-server/.venv/
+*.bak
+whatsapp-bridge/whatsapp-bridge
